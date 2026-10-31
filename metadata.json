@@ -1,0 +1,8 @@
+{
+  "name": "Pavan's Portfolio",
+  "description": "Personal portfolio website for Pavan, B.Tech CSE student showcasing skills, projects (Movie Ticket Booking, IPL Ticket Booking, Online Assignment Submission), learning goals, and contact information.",
+  "requestFramePermissions": [],
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
